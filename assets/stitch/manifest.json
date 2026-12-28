@@ -1,0 +1,89 @@
+{
+  "projectId": "11580147892359462264",
+  "title": "Écran d’Accueil Original",
+  "projectType": "DESIGN_V2",
+  "screens": [
+    {
+      "title": "Accueil",
+      "mobile": { "id": "node_10681317620614460720", "width": 390, "height": 1629 },
+      "desktop": { "id": "node_8567719461798934115", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Détail de l’artiste",
+      "mobile": { "id": "node_1242558424251787618", "width": 390, "height": 1115 },
+      "desktop": { "id": "node_8808897165922294762", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Devis IA et réservation",
+      "mobile": { "id": "node_10077273408367909459", "width": 390, "height": 974 },
+      "desktop": { "id": "node_9696779675246397057", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Mes réservations",
+      "mobile": { "id": "node_651102396079390655", "width": 390, "height": 884 },
+      "desktop": { "id": "node_10266478064167588710", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Studio Artiste",
+      "mobile": { "id": "node_8468734032613520217", "width": 390, "height": 884 },
+      "desktop": { "id": "node_2039493564415943116", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Publication vidéo et formules",
+      "mobile": { "id": "node_14128613274753377887", "width": 390, "height": 884 },
+      "desktop": { "id": "node_12611895383012615319", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Confirmation et messagerie",
+      "mobile": { "id": "node_2657344773659376690", "width": 390, "height": 884 },
+      "desktop": { "id": "node_9272740003177114421", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Catégories",
+      "mobile": { "id": "node_7897236818142080554", "width": 390, "height": 909 },
+      "desktop": { "id": "node_2680352439845230959", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Résultats filtrés : Musique et Jazz",
+      "mobile": { "id": "node_7292006842158949354", "width": 390, "height": 1395 },
+      "desktop": { "id": "node_5337692523009434627", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Profil et paramètres",
+      "mobile": { "id": "node_14245716745050159922", "width": 390, "height": 898 },
+      "desktop": { "id": "node_15348267100318919212", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Connexion et inscription",
+      "mobile": { "id": "node_15757420310990612645", "width": 390, "height": 884 },
+      "desktop": { "id": "node_6473312044005789833", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Abonnements et monétisation",
+      "mobile": { "id": "node_10763784347276133820", "width": 390, "height": 976 },
+      "desktop": { "id": "node_17633634443552493400", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Lives et Battles",
+      "mobile": { "id": "node_17854867092137009964", "width": 390, "height": 936 },
+      "desktop": { "id": "node_2364543163853240896", "width": 1280, "height": 1024 }
+    },
+    {
+      "title": "Planificateur multi-artistes",
+      "mobile": { "id": "node_16548711569482897982", "width": 390, "height": 917 },
+      "desktop": { "id": "node_13716842671297971159", "width": 1280, "height": 1024 }
+    }
+  ],
+  "assets": [
+    "thumb_jazz_16x9.jpg",
+    "avatar_lina.jpg",
+    "artist_magic_closeup.jpg",
+    "thumb_standup_16x9.jpg",
+    "artist_dance_urban.jpg",
+    "artist_jazz_stage.jpg",
+    "lina_cocktail_9x16.jpg",
+    "lina_duo_acoustic_9x16.jpg",
+    "artist_fire_street.jpg",
+    "starbook_mark.svg"
+  ]
+}
